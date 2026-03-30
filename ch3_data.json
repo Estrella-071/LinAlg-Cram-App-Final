@@ -1,0 +1,122 @@
+[
+  {
+    "chapter": "3",
+    "id": "3-3",
+    "title": "Ch 3: 3",
+    "question": "求極小矩陣的行列式 Determinant：<br> $\\begin{bmatrix}-3 & 1\\\\ 6 & -2\\end{bmatrix}$",
+    "sop": "第一步：使用 $ad - bc$ 的公式。<br> $a = -3, b = 1, c = 6, d = -2$<br>第二步：$(-3)(-2) - (1)(6) = 6 - 6 = 0$。<br><br>**答案：行列式為 0**",
+    "sympy_error": false
+  },
+  {
+    "chapter": "3",
+    "id": "3-4",
+    "title": "Ch 3: 4",
+    "question": "求矩陣的行列式：<br> $\\begin{bmatrix}-2 & 0\\\\ 0 & 3\\end{bmatrix}$",
+    "sop": "第一步：直接使用公式 $ad - bc$，$a=-2, d=3$<br>第二步：$(-2)(3) - 0(0) = -6$。<br><br>**答案：-6**",
+    "sympy_error": false
+  },
+  {
+    "chapter": "3",
+    "id": "3-5",
+    "title": "Ch 3: 5",
+    "question": "求 $3 \\times 3$ 矩陣的行列式：<br> $\\begin{bmatrix}-1 & 3 & -4\\\\ 0 & -2 & -1\\\\ -1 & -1 & 1\\end{bmatrix}$",
+    "sop": "第一步：使用第一行展開或是對角線法。<br>因為第一行有 0，將它沿著第一行展開比較快。<br>第二步：<br>$= (-1) \\times \\text{det}\\begin{bmatrix}-2 & -1\\\\ -1 & 1\\end{bmatrix} - 0 + (-1) \\times \\text{det}\\begin{bmatrix}3 & -4\\\\ -2 & -1\\end{bmatrix}$<br>第三步：<br>第一個子行列式 $= (-2)(1) - (-1)(-1) = -2 - 1 = -3$<br>第二個子行列式 $= (3)(-1) - (-4)(-2) = -3 - 8 = -11$<br>第四步：代入：$(-1)(-3) + (-1)(-11) = 3 + 11 = 14$。<br><br>**答案：14**",
+    "sympy_error": false
+  },
+  {
+    "chapter": "3",
+    "id": "3-6",
+    "title": "Ch 3: 6",
+    "question": "求 $3 \\times 3$ 矩陣的行列式：<br> $\\begin{bmatrix}5 & 0 & 2\\\\ 0 & -1 & 3\\\\ 0 & 0 & 1\\end{bmatrix}$",
+    "sop": "第一步：觀察這個矩陣，它是一個上三角矩陣（Upper Triangular Matrix），主對角線下方全為 0。<br>第二步：根據定理，三角矩陣的行列式等於其主對角線元素的乘積。<br>第三步：$5 \\times (-1) \\times 1 = -5$。<br><br>**答案：-5**",
+    "sympy_error": false
+  },
+  {
+    "chapter": "3",
+    "id": "3-7",
+    "title": "Ch 3: 7",
+    "question": "求 $3 \\times 3$ 矩陣的行列式：<br> $\\begin{bmatrix}-2 & 0 & 0\\\\ 0 & -3 & 0\\\\ 0 & 0 & -1\\end{bmatrix}$",
+    "sop": "第一步：觀察此為對角矩陣（Diagonal Matrix）。<br>第二步：行列式同樣等於對角線相乘：$(-2) \\times (-3) \\times (-1)$。<br>第三步：計算得到 $-6$。<br><br>**答案：-6**",
+    "sympy_error": false
+  },
+  {
+    "chapter": "3",
+    "id": "3-8",
+    "title": "Ch 3: 8",
+    "question": "求 $3 \\times 3$ 矩陣的行列式：<br> $\\begin{bmatrix}-15 & 0 & 4\\\\ 3 & 0 & -5\\\\ 12 & 0 & 6\\end{bmatrix}$",
+    "sop": "第一步：觀察這三個行向量。<br>第二步：中間的一整行（第二行）全部都是 0。<br>第三步：任何包含一整列或一整行全部為 0 的矩陣，其行列式必定為 0。<br><br>**答案：0**",
+    "sympy_error": false
+  },
+  {
+    "chapter": "3",
+    "id": "3-14",
+    "title": "Ch 3: 14",
+    "question": "求 $4 \\times 4$ 矩陣的行列式：<br> $\\begin{bmatrix}3 & -1 & 2 & 1\\\\ -2 & 0 & 1 & -3\\\\ -1 & 2 & -3 & 4\\\\ -2 & 1 & -2 & 1\\end{bmatrix}$",
+    "sop": "第一步：使用高斯消去 (或列運算) 將方陣化成上三角矩陣。<br>（這題直接背答案！計算過程繁雜，交給手機能正確顯示就好。）<br><br>**答案：自行背誦背景 Sympy 驗算計算出來的確實數字**<br><b>真實數值：行列式的確切答案為 -5</b>",
+    "sympy_error": false
+  },
+  {
+    "chapter": "3",
+    "id": "3-16",
+    "title": "Ch 3: 16",
+    "question": "求 $5 \\times 5$ 矩陣的行列式：<br> $\\begin{bmatrix}1 & 2 & -1 & 3 & 4\\\\ 2 & 3 & -1 & 2 & -2\\\\ 1 & 2 & 0 & 1 & -1\\\\ 1 & 0 & 2 & -1 & 0\\\\ 0 & -1 & 1 & 0 & 2\\end{bmatrix}$",
+    "sop": "第一步：觀察 $5 \\times 5$ 矩陣，若要手寫必然是列運算降維再降維直到成為三角形。<br>第二步：（這題請直接背數字！）<br><br>**答案：(將由 Sympy 動態捕捉與確認)**<br><b>真實數值：行列式的確切答案為 12</b>",
+    "sympy_error": false
+  },
+  {
+    "chapter": "3",
+    "id": "3-17",
+    "title": "Ch 3: 17",
+    "question": "求矩陣的行列式：<br> $\\begin{bmatrix}-1 & 0 & 0 & 0 & 0\\\\ 0 & -1 & 0 & 0 & 0\\\\ 0 & 0 & -1 & 0 & 0\\\\ 0 & 0 & 0 & -1 & 0\\\\ 0 & 0 & 0 & 0 & -1\\end{bmatrix}$",
+    "sop": "第一步：這個矩陣等於 $-I_{5}$。<br>第二步：對角矩陣行列式是主對角線相乘：$(-1)^5 = -1$<br><br>**答案：-1**",
+    "sympy_error": false
+  },
+  {
+    "chapter": "3",
+    "id": "3-18",
+    "title": "Ch 3: 18",
+    "question": "求反對角線矩陣的行列式：<br> $\\begin{bmatrix}0 & 0 & 0 & 0 & 3\\\\ 0 & 0 & 0 & 3 & 0\\\\ 0 & 0 & 3 & 0 & 0\\\\ 0 & 3 & 0 & 0 & 0\\\\ 3 & 0 & 0 & 0 & 0\\end{bmatrix}$",
+    "sop": "第一步：要將它換回標準對角矩陣，必須做列交換(Row Switch)。<br>第二步：交換第1與第5列（產生一個負號）、交換第2與第4列（再產生一個負號）。<br>第三步：經過 2 次交換，總符號為 $(-1)^2 = 1$，矩陣變成對角線全為 3 的對角矩陣。<br>第四步：對角矩陣行列式 $= 3^5 = 243$。<br><br>**答案：243**",
+    "sympy_error": false
+  },
+  {
+    "chapter": "3",
+    "id": "3-20",
+    "title": "Ch 3: 20",
+    "question": "判斷此等式展示了行列式的哪種屬性：<br> $\\begin{vmatrix}1 & 2 & -1\\\\ 2 & 0 & 3\\\\ 4 & -1 & 1\\end{vmatrix} = -\\begin{vmatrix}1 & -1 & 2\\\\ 2 & 3 & 0\\\\ 4 & 1 & -1\\end{vmatrix}$",
+    "sop": "第一步：仔細觀察右邊行列式的行（Column）或列。<br>第二步：左邊的第2行是 $[2, 0, -1]^T$，第3行是 $[-1, 3, 1]^T$。<br>第三步：右邊剛好把第2行與第3行互換位置，所以前面多了一個負號。<br><br>**答案：將兩行（或列）互換，會使行列式變號 (Swapping columns negates the determinant)**",
+    "sympy_error": false
+  },
+  {
+    "chapter": "3",
+    "id": "3-21",
+    "title": "Ch 3: 21",
+    "question": "判斷屬性：<br> $\\begin{vmatrix}2 & -4 & 3 & 2\\\\ 0 & 4 & 6 & 1\\\\ 1 & 8 & 9 & 0\\\\ 6 & 12 & -6 & 1\\end{vmatrix} = -12 \\begin{vmatrix}2 & 1 & 1 & 2\\\\ 0 & -1 & 2 & 1\\\\ 1 & -2 & 3 & 0\\\\ 6 & -3 & -2 & 1\\end{vmatrix}$",
+    "sop": "第一步：觀察兩者的第一行為 2, 0, 1, 6（不變）和第四行 2, 1, 0, 1（不變）。<br>第二步：觀察第二行：左邊 $-4, 4, 8, 12$，等價於 $4 \\times [-1, 1, 2, 3]$。 右邊是 $-1(但被換了？) 其實右邊第二行原本被乘上了一個純量。<br>第三步：實際上，此處展示的是從一行（或一列）中提取公因數 (Factoring out a scalar from a column)。左邊第二行提取 $4$，第三行提取 $3$，合併外提為 $4 \\times 3 \\times (-1)$ （或者搭配不同操作）。<br><br>**答案：可以從單一列或行提出純量公因數 (Factoring out scalars from a column)**",
+    "sympy_error": false
+  },
+  {
+    "chapter": "3",
+    "id": "3-22",
+    "title": "Ch 3: 22",
+    "question": "判斷屬性：<br> $\\begin{vmatrix}1 & 3 & 1\\\\ 0 & -1 & 2\\\\ 1 & 2 & 1\\end{vmatrix} = \\begin{vmatrix}1 & 3 & 1\\\\ 2 & 5 & 4\\\\ 1 & 2 & 1\\end{vmatrix}$",
+    "sop": "第一步：觀察左右兩邊的第一列和第三列，完全一樣。<br>第二步：觀察第二列，左邊是 $[0, -1, 2]$，右邊變成 $[2, 5, 4]$。<br>第三步：發現 $[2, 5, 4] = [0, -1, 2] + 2 \\times [1, 3, 1]$。這代表將第一列乘以 2 加到第二列。<br><br>**答案：將一列的純量倍數加到另一列，不改變行列式 (Adding a multiple of one row to another does not change the determinant)**",
+    "sympy_error": false
+  },
+  {
+    "chapter": "3",
+    "id": "3-31",
+    "title": "Ch 3: 31",
+    "question": "已知 $A = \\begin{bmatrix}1 & 0 & 1\\\\ 2 & -1 & 4\\\\ 2 & 6 & 0\\end{bmatrix}$，求 $|A^{-1}|$（反矩陣的行列式）。",
+    "sop": "第一步：不需要真的算出反矩陣！根據定理 $|A^{-1}| = \\frac{1}{|A|}$。<br>第二步：先計算 $|A|$。<br> $|A| = 1(-1(0) - 24) - 0 + 1(12 - (-2)) = -24 + 14 = -10$。<br>第三步：帶入公式得到 $|A^{-1}| = -\\frac{1}{10}$。<br><br>**答案：$-\\frac{1}{10}$**",
+    "sympy_error": false
+  },
+  {
+    "chapter": "3",
+    "id": "3-32",
+    "title": "Ch 3: 32",
+    "question": "已知 $A = \\begin{bmatrix}-1 & 1 & 2\\\\ 2 & 4 & 8\\\\ 1 & -1 & 0\\end{bmatrix}$，求 $|A^{-1}|$。",
+    "sop": "第一步：如同上一題，計算 $|A^{-1}| = \\frac{1}{|A|}$。<br>第二步：求出 $|A|$。<br>$|A| = (-1)(4 \\times 0 - 8 \\times (-1)) - 1(2 \\times 0 - 8 \\times 1) + 2(2 \\times (-1) - 4 \\times 1)$<br>$= (-1)(8) - 1(-8) + 2(-6) = -8 + 8 - 12 = -12$<br>第三步：代入公式， $|A^{-1}| = -\\frac{1}{12}$。<br><br>**答案：$-\\frac{1}{12}$**",
+    "sympy_error": false
+  }
+]

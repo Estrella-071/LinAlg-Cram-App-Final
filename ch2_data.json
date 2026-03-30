@@ -1,0 +1,106 @@
+[
+  {
+    "chapter": "2",
+    "id": "2-2",
+    "title": "Ch 2: 2",
+    "question": "執行矩陣運算：<br> $-2 \\begin{bmatrix}1 & 2\\\\ 5 & -4\\\\ 6 & 0\\end{bmatrix} + 8 \\begin{bmatrix}7 & 1\\\\ 1 & 2\\\\ 1 & 4\\end{bmatrix}$",
+    "sop": "第一步：將左邊矩陣每個數字乘上 -2。<br> $\\begin{bmatrix}-2 & -4\\\\ -10 & 8\\\\ -12 & 0\\end{bmatrix}$<br>第二步：將右邊矩陣每個數字乘上 8。<br> $\\begin{bmatrix}56 & 8\\\\ 8 & 16\\\\ 8 & 32\\end{bmatrix}$<br>第三步：將兩個矩陣對應位置相加。<br><br>**答案：**<br> $\\begin{bmatrix}54 & 4\\\\ -2 & 24\\\\ -4 & 32\\end{bmatrix}$",
+    "sympy_error": false
+  },
+  {
+    "chapter": "2",
+    "id": "2-3",
+    "title": "Ch 2: 3",
+    "question": "執行矩陣運算：<br> $\\begin{bmatrix}1 & 2\\\\ 5 & -4\\\\ 6 & 0\\end{bmatrix} \\begin{bmatrix}6 & -2 & 8\\\\ 4 & 0 & 0\\end{bmatrix}$",
+    "sop": "第一步：左矩陣為 $3 \\times 2$，右矩陣為 $2 \\times 3$，結果是 $3 \\times 3$。<br>第二步：兩者相乘，將左列向量與右行向量作內積。<br><br>**答案：**<br> $\\begin{bmatrix}14 & -2 & 8\\\\ 14 & -10 & 40\\\\ 36 & -12 & 48\\end{bmatrix}$",
+    "sympy_error": false
+  },
+  {
+    "chapter": "2",
+    "id": "2-6",
+    "title": "Ch 2: 6",
+    "question": "執行矩陣運算：<br> $\\begin{bmatrix}2 & 1\\\\ 6 & 0\\end{bmatrix} \\begin{bmatrix}4 & 2\\\\ -3 & 1\\end{bmatrix} + \\begin{bmatrix}-2 & 4\\\\ 0 & 4\\end{bmatrix}$",
+    "sop": "第一步：先處理乘法部分。<br> 乘積結果：$\\begin{bmatrix}5 & 5\\\\ 24 & 12\\end{bmatrix}$<br>第二步：將乘積結果與後面的矩陣相加。<br><br>**答案：**<br> $\\begin{bmatrix}3 & 9\\\\ 24 & 16\\end{bmatrix}$",
+    "sympy_error": false
+  },
+  {
+    "chapter": "2",
+    "id": "2-7",
+    "title": "Ch 2: 7",
+    "question": "將線性系統寫為矩陣形式 $Ax = b$，並解出 $x$：<br> $2x_1 + x_2 = -8$<br> $x_1 + 4x_2 = -4$",
+    "sop": "第一步：寫成 $Ax = b$ 形式，$A = \\begin{bmatrix}2 & 1\\\\ 1 & 4\\end{bmatrix}$, $b = \\begin{bmatrix}-8\\\\ -4\\end{bmatrix}$。<br>第二步：進行高斯消去求聯立解。第一列與第二列互換後，將第一列乘以 -2 加上第二列。<br>第三步：得到 $-7x_2 = 0 \\implies x_2 = 0$。<br>第四步：代回第一列得到 $x_1 = -4$。<br><br>**答案：求出 $x_1 = -4, x_2 = 0$**",
+    "sympy_error": false
+  },
+  {
+    "chapter": "2",
+    "id": "2-9",
+    "title": "Ch 2: 9",
+    "question": "將線性系統寫為矩陣形式 $Ax = b$，並解出 $x$：<br> $-3x_1 - x_2 + x_3 = 0$<br> $2x_1 + 4x_2 - 5x_3 = -3$<br> $x_1 - 2x_2 + 3x_3 = 1$",
+    "sop": "第一步：寫出 $A = \\begin{bmatrix}-3 & -1 & 1\\\\ 2 & 4 & -5\\\\ 1 & -2 & 3\\end{bmatrix}$, $b = \\begin{bmatrix}0\\\\ -3\\\\ 1\\end{bmatrix}$。<br>第二步：執行矩陣列運算 RREF 化簡，可以直接得到解答向量！<br><br>**答案：$x_1 = 1, x_2 = 5, x_3 = 8$**",
+    "sympy_error": false
+  },
+  {
+    "chapter": "2",
+    "id": "2-11",
+    "title": "Ch 2: 11",
+    "question": "已知矩陣 $A = \\begin{bmatrix}1 & 2 & -3\\\\ 0 & 1 & 2\\end{bmatrix}$。請求出 $A^T,$ $A^TA,$ 以及 $AA^T$。",
+    "sop": "第一步：求轉置矩陣 $A^T$ 只需要把橫的(列)變成直的(行)。<br>$A^T = \\begin{bmatrix}1 & 0\\\\ 2 & 1\\\\ -3 & 2\\end{bmatrix}$<br>第二步：計算 $A^TA$。<br>把 $3 \\times 2$ 的 $A^T$ 乘上 $2 \\times 3$ 的 $A$，結果是 $3 \\times 3$。<br>第三步：計算 $AA^T$。<br>把 $2 \\times 3$ 的 $A$ 乘上 $3 \\times 2$ 的 $A^T$，結果是 $2 \\times 2$。<br><br>**答案：**<br>$^T = \\begin{bmatrix}1 & 0\\\\ 2 & 1\\\\ -3 & 2\\end{bmatrix}$<br>$A^TA = \\begin{bmatrix}1 & 2 & -3\\\\ 2 & 5 & -4\\\\ -3 & -4 & 13\\end{bmatrix}$<br>$AA^T = \\begin{bmatrix}14 & -4\\\\ -4 & 5\\end{bmatrix}$",
+    "sympy_error": false
+  },
+  {
+    "chapter": "2",
+    "id": "2-13",
+    "title": "Ch 2: 13",
+    "question": "已知列向量 $A = \\begin{bmatrix}1\\\\ 3\\\\ -1\\end{bmatrix}$。請求出 $A^T,$ $A^TA,$ 以及 $AA^T$。",
+    "sop": "第一步：求出轉置矩陣 $A^T = \\begin{bmatrix}1 & 3 & -1\\end{bmatrix}$。<br>第二步：$A^TA$ 是純量內積，$1(1) + 3(3) + (-1)(-1) = 11$（或者 $1 \\times 1$ 矩陣）。<br>第三步：$AA^T$ 是 $3 \\times 1$ 乘以 $1 \\times 3$，結果是 $3 \\times 3$ 矩陣。每個元素由對應的行列相乘得出。<br><br>**答案：**<br>$A^T = \\begin{bmatrix}1 & 3 & -1\\end{bmatrix}$<br>$A^TA = \\begin{bmatrix}11\\end{bmatrix}$<br>$AA^T = \\begin{bmatrix}1 & 3 & -1\\\\ 3 & 9 & -3\\\\ -1 & -3 & 1\\end{bmatrix}$",
+    "sympy_error": false
+  },
+  {
+    "chapter": "2",
+    "id": "2-16",
+    "title": "Ch 2: 16",
+    "question": "求出矩陣反矩陣 Inverse (若其存在)：<br> $A = \\begin{bmatrix}4 & -1\\\\ -8 & 2\\end{bmatrix}$",
+    "sop": "第一步：檢查 $2 \\times 2$ 反矩陣公式。要先計算行列式 $ad - bc$。<br>第二步：$(4)(2) - (-1)(-8) = 8 - 8 = 0$。<br>第三步：因為行列式為 0，這代表矩陣不可逆。<br><br>**答案：反矩陣不存在 (Singular / Does not exist)**",
+    "sympy_error": true
+  },
+  {
+    "chapter": "2",
+    "id": "2-18",
+    "title": "Ch 2: 18",
+    "question": "求出矩陣反矩陣 Inverse (若其存在)：<br> $A = \\begin{bmatrix}1 & 1 & 1\\\\ 0 & 1 & 1\\\\ 0 & 0 & 1\\end{bmatrix}$",
+    "sop": "第一步：這是一個上三角矩陣(Upper triangular)，對角線全為 1，所以可逆。<br>第二步：使用高斯-若爾當消去法 $[A | I] \\to [I | A^{-1}]$。<br>第三步：從下到上消去上半部的1。第二列減去第三列，第一列減去第二列與第三列。<br><br>**答案：**<br>$A^{-1} = \\begin{bmatrix}1 & -1 & 0\\\\ 0 & 1 & -1\\\\ 0 & 0 & 1\\end{bmatrix}$",
+    "sympy_error": false
+  },
+  {
+    "chapter": "2",
+    "id": "2-21",
+    "title": "Ch 2: 21",
+    "question": "使用反矩陣解下列聯立方程式：<br> $-x_1 + x_2 + 2x_3 = 1$<br> $2x_1 + 3x_2 + x_3 = -2$<br> $5x_1 + 4x_2 + 2x_3 = 4$",
+    "sop": "第一步：寫成 $Ax = b$。<br>$A = \\begin{bmatrix}-1 & 1 & 2\\\\ 2 & 3 & 1\\\\ 5 & 4 & 2\\end{bmatrix}$, $b = \\begin{bmatrix}1\\\\ -2\\\\ 4\\end{bmatrix}$。<br>第二步：求出 $A$ 的反矩陣 $A^{-1}$。<br>第三步：將 $x = A^{-1}b$ 計算出來。<br><br>**答案：解為 $x_1 = 1, x_2 = -2, x_3 = 2$**",
+    "sympy_error": false
+  },
+  {
+    "chapter": "2",
+    "id": "2-22",
+    "title": "Ch 2: 22",
+    "question": "使用反矩陣解方程式：<br> $x_1 + x_2 + 2x_3 = 0$<br> $x_1 - x_2 + x_3 = -1$<br> $2x_1 + x_2 + x_3 = 2$",
+    "sop": "第一步：寫成 $x = A^{-1}b$。 $b = \\begin{bmatrix}0\\\\ -1\\\\ 2\\end{bmatrix}$。<br>第二步：找出 $A = \\begin{bmatrix}1 & 1 & 2\\\\ 1 & -1 & 1\\\\ 2 & 1 & 1\\end{bmatrix}$ 的反矩陣。<br>第三步：套用矩陣乘法 $A^{-1}b$ 得到答案。<br><br>**答案：解為 $x_1 = 1, x_2 = 1, x_3 = -1$**",
+    "sympy_error": false
+  },
+  {
+    "chapter": "2",
+    "id": "2-23",
+    "title": "Ch 2: 23",
+    "question": "使用反矩陣解矩陣方程式：<br> $\\begin{bmatrix}5 & 4\\\\ -1 & 1\\end{bmatrix} \\begin{bmatrix}x\\\\ y\\end{bmatrix} = \\begin{bmatrix}-15\\\\ -6\\end{bmatrix}$",
+    "sop": "第一步：求左邊方陣的反矩陣。行列式為 $5(1) - 4(-1) = 9$。<br>反矩陣為 $\\frac{1}{9}\\begin{bmatrix}1 & -4\\\\ 1 & 5\\end{bmatrix}$。<br>第二步：將反矩陣乘以右邊的向量。<br> $\\frac{1}{9}\\begin{bmatrix}1 & -4\\\\ 1 & 5\\end{bmatrix} \\begin{bmatrix}-15\\\\ -6\\end{bmatrix} = \\frac{1}{9}\\begin{bmatrix}-15+24\\\\ -15-30\\end{bmatrix} = \\frac{1}{9}\\begin{bmatrix}9\\\\ -45\\end{bmatrix} = \\begin{bmatrix}1\\\\ -5\\end{bmatrix}$。<br><br>**答案：$x = 1, y = -5$**",
+    "sympy_error": false
+  },
+  {
+    "chapter": "2",
+    "id": "2-24",
+    "title": "Ch 2: 24",
+    "question": "使用反矩陣解方程式：<br> $\\begin{bmatrix}2 & -1\\\\ 3 & 4\\end{bmatrix} \\begin{bmatrix}x\\\\ y\\end{bmatrix} = \\begin{bmatrix}5\\\\ -2\\end{bmatrix}$",
+    "sop": "第一步：求反矩陣。行列式 $2(4) - (-1)3 = 11$。<br>反矩陣為 $\\frac{1}{11}\\begin{bmatrix}4 & 1\\\\ -3 & 2\\end{bmatrix}$。<br>第二步：乘以右邊向量。<br> $\\frac{1}{11}\\begin{bmatrix}4 & 1\\\\ -3 & 2\\end{bmatrix} \\begin{bmatrix}5\\\\ -2\\end{bmatrix} = \\frac{1}{11}\\begin{bmatrix}20-2\\\\ -15-4\\end{bmatrix} = \\frac{1}{11}\\begin{bmatrix}18\\\\ -19\\end{bmatrix}$。<br><br>**答案：$x = \\frac{18}{11}, y = -\\frac{19}{11}$**",
+    "sympy_error": false
+  }
+]
